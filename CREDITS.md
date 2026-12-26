@@ -1,36 +1,43 @@
 # Credits
 
-Third-party photos, fonts and libraries used by `index.html`.
+Third-party photography, fonts, and libraries used by `index.html` and `index.gsap.html`.
 
-## Photos (Unsplash License)
+## Portrait
 
-Loaded from images.unsplash.com. Free to use under the [Unsplash License](https://unsplash.com/license); not covered by this template's MIT license.
+- `assets/dr-kulkarni-portrait.jpg` — Executive portrait of Dr. Rajeshwar Kulkarni (local asset).
 
-| # | Photo | Author | Used in |
-|---|---|---|---|
-| 1 | [0u3BuccTGt8](https://unsplash.com/photos/street-intersection-with-lisbon-apartment-buildings-0u3BuccTGt8?utm_source=8b_templates&utm_medium=referral) | [Timur Seyfelmlyukov](https://unsplash.com/@timurse?utm_source=8b_templates&utm_medium=referral) | opening, contact |
-| 2 | [uEYQg5W0Qxk](https://unsplash.com/photos/modern-building-with-an-interesting-design-uEYQg5W0Qxk?utm_source=8b_templates&utm_medium=referral) | [po yu](https://unsplash.com/@poyu67?utm_source=8b_templates&utm_medium=referral) | buildings |
-| 3 | [TDWdFjxJyr0](https://unsplash.com/photos/a-tall-building-with-balconies-on-the-top-of-it-TDWdFjxJyr0?utm_source=8b_templates&utm_medium=referral) | [Zhen Yao](https://unsplash.com/@rex_filmer?utm_source=8b_templates&utm_medium=referral) | buildings |
-| 4 | [fs7fE0dxtDI](https://unsplash.com/photos/modern-building-with-a-person-pushing-a-stroller-fs7fE0dxtDI?utm_source=8b_templates&utm_medium=referral) | [Klarin Steffens](https://unsplash.com/@klarin_steffens?utm_source=8b_templates&utm_medium=referral) | buildings |
-| 5 | [EJX2FjBjhsQ](https://unsplash.com/photos/a-car-is-parked-in-front-of-a-house-EJX2FjBjhsQ?utm_source=8b_templates&utm_medium=referral) | [Yum Cheol-Ho](https://unsplash.com/@rusweboi?utm_source=8b_templates&utm_medium=referral) | buildings |
-| 6 | [q58Y_5I2648](https://unsplash.com/photos/brown-wooden-framed-glass-window-q58Y_5I2648?utm_source=8b_templates&utm_medium=referral) | [Zachary Keimig](https://unsplash.com/@zacharykeimig?utm_source=8b_templates&utm_medium=referral) | buildings |
-| 7 | [7uterMckwhk](https://unsplash.com/photos/two-people-stand-on-a-sidewalk-next-to-a-building-7uterMckwhk?utm_source=8b_templates&utm_medium=referral) | [atelierbyvineeth ...](https://unsplash.com/@atelierbyvineeth?utm_source=8b_templates&utm_medium=referral) | scan |
-| 8 | [18iO1TtkLcg](https://unsplash.com/photos/colorful-row-houses-with-yellow-and-blue-facades-18iO1TtkLcg?utm_source=8b_templates&utm_medium=referral) | [zubair.works](https://unsplash.com/@zubair_works?utm_source=8b_templates&utm_medium=referral) | neighbours |
-| 9 | [M5q5VGpGd98](https://unsplash.com/photos/a-tall-building-with-a-small-balcony-M5q5VGpGd98?utm_source=8b_templates&utm_medium=referral) | [Danist Soh](https://unsplash.com/@danist07?utm_source=8b_templates&utm_medium=referral) | floors |
-| 10 | [WUY0W2RSiBw](https://unsplash.com/photos/man-working-on-architectural-model-at-desk-WUY0W2RSiBw?utm_source=8b_templates&utm_medium=referral) | [GN Group](https://unsplash.com/@gnhearingglobal?utm_source=8b_templates&utm_medium=referral) | studio |
-| 11 | [HjxY9EE9eVY](https://unsplash.com/photos/woman-in-white-shirt-standing-near-brown-wall-HjxY9EE9eVY?utm_source=8b_templates&utm_medium=referral) | [Rizky Sabriansyah](https://unsplash.com/@rizkysabriansyah?utm_source=8b_templates&utm_medium=referral) | studio |
-| 12 | [5gy9dLSKywQ](https://unsplash.com/photos/a-man-sitting-down-with-his-hands-on-his-hips-5gy9dLSKywQ?utm_source=8b_templates&utm_medium=referral) | [Taras Chernus](https://unsplash.com/@chernus_tr?utm_source=8b_templates&utm_medium=referral) | studio |
-| 13 | [QGECZ9lT8F0](https://unsplash.com/photos/woman-in-white-crew-neck-shirt-QGECZ9lT8F0?utm_source=8b_templates&utm_medium=referral) | [Rizky Sabriansyah](https://unsplash.com/@rizkysabriansyah?utm_source=8b_templates&utm_medium=referral) | studio |
-| 14 | [IM8TuWhwxDM](https://unsplash.com/photos/man-in-black-crew-neck-shirt-wearing-white-earbuds-IM8TuWhwxDM?utm_source=8b_templates&utm_medium=referral) | [Tai Ngo](https://unsplash.com/@taingo?utm_source=8b_templates&utm_medium=referral) | studio |
+## Photography (Unsplash License)
+
+15 distinct photos loaded from `images.unsplash.com` under the [Unsplash License](https://unsplash.com/license):
+
+| Photo ID | Subject | Used in |
+|---|---|---|
+| `photo-1562774053-701939374585` | Modern university campus facade | Hero layered opening slabs |
+| `photo-1606761568499-6d2451b23c66` | University engineering auditorium | Initiatives — NAAC 'A+' Accreditation |
+| `photo-1581092160562-40aa08e78837` | Precision robotics & prototyping lab | Initiatives — Innovation & Incubation Cell |
+| `photo-1517245386807-bb43f82c33c4` | Faculty–industry seminar & partnership | Initiatives — Global Industry MoUs |
+| `photo-1581092335397-9583eb92d232` | Automated CNC & manufacturing testing | Initiatives — Centre for AI & Robotics |
+| `photo-1523580494863-6f3031224c94` | Graduating engineering cohort | Initiatives — 94% Graduate Progression |
+| `photo-1503387762-592deb58ef4e` | CAD blueprints & precision drafting | Leadership Pillars (crosshair scan-line) |
+| `photo-1531482615713-2afd69097998` | Engineering researchers collaborating | Guiding Philosophy & Research Focus |
+| `photo-1595658511703-2cad160de181` | Cantilevered concrete university library | Campus Ecosystem (7-slice cutaway) |
+| `photo-1581091226825-a6a2a5aee158` | Senior engineering laboratory scene | Leadership Journey — Principal |
+| `photo-1524178232363-1fb2b075b655` | Academic seminar & mentoring | Leadership Journey — Dean of Academics |
+| `photo-1717386255773-1e3037c81788` | Smart industry robotics & automation | Leadership Journey — Head of Department |
+| `photo-1521587760476-6c12a4b040da` | Grand academic research library | Leadership Journey — Ph.D., IIT Bombay |
+| `photo-1541339907198-e08756dedf3f` | University campus courtyard & hall | Leadership Journey — M.Tech / B.E. |
+| `photo-1507842217343-583bb7270b66` | Darkened architectural library hall | Correspondence (full-bleed backdrop) |
 
 ## Fonts (SIL Open Font License 1.1)
 
-- Mozilla Headline, Google Fonts: https://fonts.google.com/specimen/Mozilla+Headline
-- Mozilla Text, Google Fonts: https://fonts.google.com/specimen/Mozilla+Text
+- [Mozilla Headline](https://fonts.google.com/specimen/Mozilla+Headline) — Google Fonts
+- [Mozilla Text](https://fonts.google.com/specimen/Mozilla+Text) — Google Fonts
 
 ## Libraries
 
-`index.html` uses none. `index.gsap.html` uses:
+- [GSAP 3.13.0 & ScrollTrigger](https://gsap.com/standard-license) — GreenSock standard license (jsDelivr)
+- [Lenis 1.3.27](https://github.com/darkroomengineering/lenis) — MIT License (jsDelivr)
 
-- GSAP 3.13.0, GreenSock, standard "no charge" license: https://gsap.com/standard-license
-- Lenis 1.3.27, darkroom.engineering, MIT: https://github.com/darkroomengineering/lenis
+## Template Attribution
+
+Based on the MIT-licensed layout by [8B](https://8b.com/) (see header notice in `index.html` and `LICENSE`).
